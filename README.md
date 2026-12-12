@@ -26,3 +26,7 @@ This is a public showcase. The playable game and rankings are hosted on the offi
 ## Feedback
 
 Found a reproducible problem? Open [CLOCK OUT Issues](https://github.com/offclockorigin/clock-out/issues), choose **New issue**, and select **CLOCK OUT bug report**. For general impressions, use the [playtest discussion](https://github.com/offclockorigin/clock-out/discussions/1). GitHub issues are public; report anything sensitive through the [official contact form](https://offclockorigin.com/contact).
+
+## Press kit
+
+[View the CLOCK OUT press kit](https://github.com/offclockorigin/clock-out/discussions/2) for ready-to-use descriptions, cover artwork, and a downloadable gameplay screenshot.
