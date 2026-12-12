@@ -22,3 +22,7 @@ Clock out of the office and jump, double-jump, or slide through six districts. C
 [OFFCLOCK Origin](https://offclockorigin.com/) · [X](https://x.com/OffclockOrigin) · [Telegram](https://t.me/offclockoriginofficial) · [Support](https://offclockorigin.com/contact)
 
 This is a public showcase. The playable game and rankings are hosted on the official OFFCLOCK website; production source code is not included.
+
+## Feedback
+
+Found a reproducible problem? Open [CLOCK OUT Issues](https://github.com/offclockorigin/clock-out/issues), choose **New issue**, and select **CLOCK OUT bug report**. For general impressions, use the [playtest discussion](https://github.com/offclockorigin/clock-out/discussions/1). GitHub issues are public; report anything sensitive through the [official contact form](https://offclockorigin.com/contact).
