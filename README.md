@@ -13,9 +13,13 @@ Clock out of the office and jump, double-jump, or slide through six districts. C
 
 The updated course is live, with a clearer opening objective and three optional unranked practice lessons for jumping, sliding and double-jumping. Open the speaker control to independently adjust music, sound effects and ambience, or mute everything; settings save in your browser.
 
-Updated and Classic courses have separate global rankings. Previous Classic scores and usernames remain accessible; set a new best on the updated course without comparing scores from different versions. No cash or token prizes.
+Updated and Classic courses have separate global rankings. Previous Classic scores and usernames remain accessible; set a new best on the updated course without comparing scores from different versions. Ordinary game rankings do not award cash or token prizes.
 
 [Read the development update and share feedback](https://github.com/offclockorigin/clock-out/discussions/3).
+
+## CLOCK OUT World Championship (December 30, 2026 – January 29, 2027)
+
+The OFFCLOCK community is hosting a separate, optional 30-day championship. Entry is free; no token purchase or holding is required. See the [official championship announcement](https://github.com/offclockorigin/clock-out/discussions/4) for the prize pool, qualification requirements and registration in the [official Telegram community](https://t.me/offclockoriginofficial). Championship standings are separate from the public all-time game rankings.
 
 ## Pick a mode
 
